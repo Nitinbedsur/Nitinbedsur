@@ -31,6 +31,18 @@ A wireless angle-control prototype integrating ESP32, MPU6050, ESP32-CAM, Arduin
 
 [View Project Repository](https://github.com/Nitinbedsur/Wireless-IMU-Based-Angle-Controlled-Platform)
 
+### Smart Embedded Face Recognition Attendance System
+
+An embedded systems and computer vision project using ESP32-CAM and Python for multi-face recognition and automated attendance recording.
+
+- ESP32-CAM image capture over Wi-Fi
+- Multi-face detection and recognition
+- Attendance recording in Excel
+- OLED status and recognition display
+- PIR-based motion detection and buzzer notification
+
+[View Project Repository](https://github.com/Nitinbedsur/Smart-Embedded-Face-Recognition-Attendance-System)
+
 ## 📚 Currently Learning
 - Embedded C programming
 - Microcontroller architecture
