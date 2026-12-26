@@ -4,19 +4,31 @@ I'm an Electronics and Communication Engineering student interested in embedded 
 
 I enjoy building practical projects, experimenting with hardware, and learning how embedded systems interact with the real world.
 
-## 🎓 About Me
-- 🎓 Electronics and Communication Engineering student
-- 🔧 Interested in Embedded Systems and Microcontrollers
-- 💻 Learning C, Embedded C and hardware interfacing
-- 🚀 Building practical electronics and embedded projects
+## 👨‍💻 About Me
 
-## 🛠️ Technical Interests
-- Embedded Systems
-- Arduino and ESP32
-- C and Embedded C
-- Sensor Interfacing
-- UART, I2C and Wireless Communication
-- Hardware Debugging and Prototyping
+- Electronics and Communication Engineering student with an interest in Embedded Systems and  Firmware Development.
+- Focused on microcontroller programming, sensor interfacing and hardware–software integration.
+- Hands-on experience developing embedded systems projects using ESP32, ESP32-CAM and Arduino platforms.
+- Familiar with C, Embedded C, Python and communication protocols such as UART, I2C and UDP.
+- Interested in embedded firmware, electronics hardware development, testing and debugging.
+- Continuously developing technical skills through practical engineering projects and self-learning.
+- Aspiring to build a career in Embedded Systems and Electronics Product Development.
+
+## Technical Skills
+
+**Programming:** C, Embedded C, Python, C++ (Arduino)
+
+**Microcontrollers:** ESP32, ESP32-CAM, Arduino Mega
+
+**Communication Protocols:** UART, I2C, Wi-Fi, UDP
+
+**Embedded Systems:** Sensor Interfacing, GPIO, Hardware–Software Integration, Firmware Development
+
+**Hardware:** MPU6050, PIR Sensor, OLED Display, GPS, IR Sensor
+
+**Development Tools:** Arduino IDE, VS Code, Git, GitHub
+
+**Computer Vision:** OpenCV, Face Detection, Face Recognition
 
 ## 📌 Featured Project
 
